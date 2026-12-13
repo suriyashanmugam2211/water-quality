@@ -1,0 +1,6 @@
+{
+  "name": "Water Quality Prediction and Analysis",
+  "description": "End-to-end machine learning laboratory dashboard for predicting drinking water potability from nine chemical and physical parameters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,60 @@
+{
+  "best_model_key": "random_forest",
+  "best_model_name": "Random Forest Classifier",
+  "feature_columns": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "random_state": 42,
+  "split_summary": {
+    "initial_rows": 3276,
+    "rows_dropped_missing_target": 0,
+    "duplicate_rows_dropped": 0,
+    "cleaned_rows": 3276,
+    "train_rows": 2620,
+    "test_rows": 656,
+    "train_potable_pct": 39.01,
+    "test_potable_pct": 39.02,
+    "train_medians": {
+      "ph": 7.035,
+      "Hardness": 196.9281,
+      "Solids": 20866.3358,
+      "Chloramines": 7.1182,
+      "Sulfate": 333.0735,
+      "Conductivity": 424.9413,
+      "Organic_carbon": 14.2148,
+      "Trihalomethanes": 66.5657,
+      "Turbidity": 3.9696
+    }
+  },
+  "selection_scores": {
+    "logistic_regression": {
+      "f1_potable": 0.0,
+      "f1_macro": 0.3787878787878788,
+      "recall_unsafe": 1.0
+    },
+    "decision_tree": {
+      "f1_potable": 0.384,
+      "f1_macro": 0.5687342582710779,
+      "recall_unsafe": 0.8825
+    },
+    "random_forest": {
+      "f1_potable": 0.4322916666666667,
+      "f1_macro": 0.5986889367816092,
+      "recall_unsafe": 0.8875
+    }
+  },
+  "saved_models": {
+    "logistic_regression": "logistic_regression.pkl",
+    "decision_tree": "decision_tree.pkl",
+    "random_forest": "random_forest.pkl",
+    "best_model": "best_model.pkl"
+  }
+}

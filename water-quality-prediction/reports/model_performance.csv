@@ -1,0 +1,4 @@
+model_key,model_name,accuracy,precision_potable,recall_potable,f1_potable,precision_unsafe,recall_unsafe,f1_unsafe,f1_macro,f1_weighted,roc_auc,tn,fp,fn,tp
+logistic_regression,Logistic Regression,0.6098,0.0,0.0,0.0,0.6098,1.0,0.7576,0.3788,0.4619,0.5481,400,0,256,0
+decision_tree,Decision Tree Classifier,0.6479,0.605,0.2812,0.384,0.6574,0.8825,0.7535,0.5687,0.6093,0.6166,353,47,184,72
+random_forest,Random Forest Classifier,0.6677,0.6484,0.3242,0.4323,0.6723,0.8875,0.7651,0.5987,0.6352,0.6636,355,45,173,83
